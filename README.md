@@ -14,8 +14,7 @@
 <img src="https://komarev.com/ghpvc/?username=Gokcinodul&style=flat-square&color=2c5364&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
-## 💎 Custom Software & Sponsorship
- 
+<h2>💎 Custom Software &amp; Sponsorship</h2>
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -51,35 +50,30 @@
 </table>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
 <img align="right" width="380" src="https://github-readme-stats.vercel.app/api?username=Gokcinodul&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight&bg_color=0d1117&title_color=4FD1C5&icon_color=4FD1C5" alt="GitHub stats"/>
-## ✦ About Me
- 
-I'm a **software engineer** working on the parts of software where small details carry real weight —
-**payments, forms, localisation, mobile and the data that moves between them.**
- 
-Most recently at **Uzbekistan Airways**, I built software for an international airline, where a single
-booking crosses currencies, languages, phone formats and payment systems. That's where my rule comes from:
- 
-> **Locale-aware by default. Validated at the edge. Reliable for every user, in every country.**
- 
+<h2>✦ About Me</h2>
+<p>I'm a <strong>software engineer</strong> working on the parts of software where small details carry real weight —
+<strong>payments, forms, localisation, mobile and the data that moves between them.</strong></p>
+<p>Most recently at <strong>Uzbekistan Airways</strong>, I built software for an international airline, where a single
+booking crosses currencies, languages, phone formats and payment systems. That's where my rule comes from:</p>
+<blockquote>
+<p><strong>Locale-aware by default. Validated at the edge. Reliable for every user, in every country.</strong></p>
+</blockquote>
 <br clear="right"/>
-```ts
-const gokcin = {
-  role:        "Software Engineer",
-  experience:  ["Uzbekistan Airways", "Ruubiko"],
-  building:    "Fieldsmith — input formatting for every locale",
-  focus:       ["Payments", "i18n / l10n", "E-commerce", "Mobile apps", "Form UX & a11y"],
-  stack:       ["Rust", "Go", "C++", "Java", "Kotlin", "C#", "Python", "TypeScript", "PHP"],
-  mobile:      ["Swift / SwiftUI", "Kotlin / Jetpack Compose", "Flutter / Dart", "React Native"],
-  principles:  ["Zero dependencies when possible", "Tests before releases", "Typed public APIs"],
-  languages:   ["Türkçe", "English", "Русский"],
-  basedIn:     "Türkiye ⇄ Uzbekistan",
-  openTo:      ["Custom software", "Engineering roles", "Sponsorship", "Open source"],
+<pre><code class="language-ts">const gokcin = {
+  role:        &quot;Software Engineer&quot;,
+  experience:  [&quot;Uzbekistan Airways&quot;, &quot;Ruubiko&quot;],
+  building:    &quot;Fieldsmith — input formatting for every locale&quot;,
+  focus:       [&quot;Payments&quot;, &quot;i18n / l10n&quot;, &quot;E-commerce&quot;, &quot;Mobile apps&quot;, &quot;Form UX &amp; a11y&quot;],
+  stack:       [&quot;Rust&quot;, &quot;Go&quot;, &quot;C++&quot;, &quot;Java&quot;, &quot;Kotlin&quot;, &quot;C#&quot;, &quot;Python&quot;, &quot;TypeScript&quot;, &quot;PHP&quot;],
+  mobile:      [&quot;Swift / SwiftUI&quot;, &quot;Kotlin / Jetpack Compose&quot;, &quot;Flutter / Dart&quot;, &quot;React Native&quot;],
+  principles:  [&quot;Zero dependencies when possible&quot;, &quot;Tests before releases&quot;, &quot;Typed public APIs&quot;],
+  languages:   [&quot;Türkçe&quot;, &quot;English&quot;, &quot;Русский&quot;],
+  basedIn:     &quot;Türkiye ⇄ Uzbekistan&quot;,
+  openTo:      [&quot;Custom software&quot;, &quot;Engineering roles&quot;, &quot;Sponsorship&quot;, &quot;Open source&quot;],
 };
-```
- 
+</code></pre>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
-## ⭐ Featured — Fieldsmith
- 
+<h2>⭐ Featured — Fieldsmith</h2>
 <p align="center">
 <a href="https://github.com/Gokcinodul/fieldsmith"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Gokcinodul&repo=fieldsmith&theme=tokyonight&bg_color=0d1117&title_color=4FD1C5&icon_color=4FD1C5&hide_border=true" alt="Fieldsmith"/></a>
 </p>
@@ -108,15 +102,13 @@ One file · <b>zero dependencies</b> · <b>~21 KB gzipped</b> · TypeScript type
 </td>
 </tr>
 </table>
-```js
-new Fieldsmith('#amount', { currency: 'EUR', locale: 'de-DE' });   // 1.234.567,50 €
+<pre><code class="language-js">new Fieldsmith('#amount', { currency: 'EUR', locale: 'de-DE' });   // 1.234.567,50 €
 new Fieldsmith('#phone',  { phone: { country: 'GB' } });           // 07700 900123
 new Fieldsmith('#card',   { creditCard: true });                   // 4111 1111 1111 1111
- 
+&#8203;
 Fieldsmith.isValid('DE89 3704 0044 0532 0130 00', 'iban');         // true
-Fieldsmith.detectCard('9792 03');                                  // "troy"
-```
- 
+Fieldsmith.detectCard('9792 03');                                  // &quot;troy&quot;
+</code></pre>
 <p align="center">
 <a href="https://Gokcinodul.github.io/fieldsmith/"><b>▶ Try the live demo</b></a> &nbsp;·&nbsp;
 <a href="https://github.com/Gokcinodul/fieldsmith"><b>📖 Read the docs</b></a> &nbsp;·&nbsp;
@@ -124,8 +116,7 @@ Fieldsmith.detectCard('9792 03');                                  // "troy"
 <a href="https://github.com/sponsors/Gokcinodul"><b>💖 Sponsor</b></a>
 </p>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
-## 💼 Experience
- 
+<h2>💼 Experience</h2>
 <table>
 <tr>
 <td width="90" align="center">✈️</td>
@@ -145,8 +136,7 @@ Building <b>Fieldsmith</b> and the <b>Ruubiko e-commerce</b> platform; payment g
 </tr>
 </table>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
-## 🧰 More Projects
- 
+<h2>🧰 More Projects</h2>
 <p align="center">
 <a href="https://github.com/Gokcinodul/kuveyt"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Gokcinodul&repo=kuveyt&theme=tokyonight&bg_color=0d1117&title_color=4FD1C5&icon_color=4FD1C5&hide_border=true" alt="kuveyt"/></a>
 <a href="https://github.com/Gokcinodul/php-api-doviz"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Gokcinodul&repo=php-api-doviz&theme=tokyonight&bg_color=0d1117&title_color=4FD1C5&icon_color=4FD1C5&hide_border=true" alt="php-api-doviz"/></a>
@@ -158,18 +148,45 @@ Building <b>Fieldsmith</b> and the <b>Ruubiko e-commerce</b> platform; payment g
 <details>
 <summary><b>📋 Project details</b></summary>
 <br/>
-| Project | What it does | Stack |
-|---|---|---|
-| [**kuveyt**](https://github.com/Gokcinodul/kuveyt) | Kuveyt Türk **Virtual POS** payment gateway integration for Laravel. | PHP · Laravel |
-| [**php-api-doviz**](https://github.com/Gokcinodul/php-api-doviz) | Drop-in helper that adds **live exchange rates** for many currencies to any site. | PHP |
-| [**EcommerceX**](https://github.com/Gokcinodul/EcommerceX) | **Ruubiko e-commerce** platform — catalogue, cart and order flow. | PHP |
-| [**bootstrap-maxlength**](https://github.com/Gokcinodul/bootstrap-maxlength) | Remaining-character counter using Bootstrap badges and HTML5 `maxlength`. | JavaScript · Bootstrap |
-| [**gulp**](https://github.com/Gokcinodul/gulp) | Gulp setup and Turkish guide for automating front-end build tasks. | JavaScript · Gulp |
- 
+<table>
+<thead>
+<tr>
+<th>Project</th>
+<th>What it does</th>
+<th>Stack</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/Gokcinodul/kuveyt"><strong>kuveyt</strong></a></td>
+<td>Kuveyt Türk <strong>Virtual POS</strong> payment gateway integration for Laravel.</td>
+<td>PHP · Laravel</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Gokcinodul/php-api-doviz"><strong>php-api-doviz</strong></a></td>
+<td>Drop-in helper that adds <strong>live exchange rates</strong> for many currencies to any site.</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Gokcinodul/EcommerceX"><strong>EcommerceX</strong></a></td>
+<td><strong>Ruubiko e-commerce</strong> platform — catalogue, cart and order flow.</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Gokcinodul/bootstrap-maxlength"><strong>bootstrap-maxlength</strong></a></td>
+<td>Remaining-character counter using Bootstrap badges and HTML5 <code>maxlength</code>.</td>
+<td>JavaScript · Bootstrap</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Gokcinodul/gulp"><strong>gulp</strong></a></td>
+<td>Gulp setup and Turkish guide for automating front-end build tasks.</td>
+<td>JavaScript · Gulp</td>
+</tr>
+</tbody>
+</table>
 </details>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
-## 🛠️ Tech Stack
- 
+<h2>🛠️ Tech Stack</h2>
 <h3 align="center">⚙️ Systems & Performance</h3>
 <p align="center">
 <img src="https://skillicons.dev/icons?i=rust,go,cpp,c,zig&theme=dark&perline=10" alt="Systems languages"/>
@@ -218,8 +235,7 @@ Building <b>Fieldsmith</b> and the <b>Ruubiko e-commerce</b> platform; payment g
 <code>Native iOS &amp; Android</code> · <code>Cross-platform mobile</code> · <code>In-app payments</code> · <code>Push notifications</code> · <code>Offline-first apps</code>
 </p>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
-## 📈 Activity
- 
+<h2>📈 Activity</h2>
 <p align="center">
 <img width="49%" src="https://streak-stats.demolab.com?user=Gokcinodul&theme=tokyonight&background=0d1117&ring=4FD1C5&fire=4FD1C5&currStreakLabel=4FD1C5&hide_border=true" alt="Streak"/>
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokcinodul&layout=compact&langs_count=8&theme=tokyonight&bg_color=0d1117&title_color=4FD1C5&hide_border=true" alt="Top languages"/>
@@ -233,8 +249,7 @@ Building <b>Fieldsmith</b> and the <b>Ruubiko e-commerce</b> platform; payment g
 <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/Gokcinodul/Gokcinodul/output/github-snake.svg"/>
 </picture>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
-## 📫 Let's Build Something
- 
+<h2>📫 Let's Build Something</h2>
 <p align="center">
 Have an idea, a product or a problem that needs <b>custom software</b>?<br/>
 Web, mobile, payments or integrations — <b>send me a message and let's talk.</b>
