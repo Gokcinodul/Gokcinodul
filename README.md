@@ -1,114 +1,248 @@
-<h1 align="center">Gökçin Ödül</h1>
-<h3 align="center">Software Engineer · Web, Payments & Developer Tools · Türkiye / Uzbekistan</h3>
- 
 <p align="center">
-  <a href="mailto:gokcinodul@yandex.com"><img src="https://img.shields.io/badge/Email-gokcinodul%40yandex.com-FC3F1D?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
-  <a href="https://Gokcinodul.github.io/fieldsmith/"><img src="https://img.shields.io/badge/Fieldsmith-Live_Demo-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white" alt="Fieldsmith demo"/></a>
-  <a href="https://github.com/sponsors/Gokcinodul"><img src="https://img.shields.io/badge/Sponsor-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor"/></a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=G%C3%B6k%C3%A7in%20%C3%96d%C3%BCl&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Creator%20of%20Fieldsmith&descSize=20&descAlignY=58&animation=fadeIn" alt="Gökçin Ödül"/>
 </p>
----
- 
-## 👋 About Me
- 
-I'm a **software engineer** who builds the parts of the web where details matter most:
-**payments, forms, localisation and the data that flows between them.**
- 
-Most recently I worked at **Uzbekistan Airways**, building software for an international airline —
-where every booking crosses currencies, languages, phone formats and payment systems. That experience
-shaped how I write code today: **locale-aware by default, validated at the edge, and reliable for every user, in every country.**
- 
-- 🛠️ Creator of **[Fieldsmith](https://github.com/Gokcinodul/fieldsmith)** — a zero-dependency input-formatting library for every locale
-- 💳 Hands-on with **payment integrations** — bank virtual POS, card validation, IBAN, currency handling
-- 🛒 Built **e-commerce** platforms end to end, from product catalogue to checkout
-- 🧪 Ship with **tests, CI/CD and typed APIs** — clean releases, not just working code
-- 🌍 Türkçe · English · Русский — comfortable working across Türkiye and Central Asia
----
- 
-## ⭐ Featured Project — Fieldsmith
+<p align="center">
+<a href="https://github.com/Gokcinodul/fieldsmith"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=4FD1C5&center=true&vCenter=true&width=720&lines=Payments+%E2%80%A2+Forms+%E2%80%A2+Localisation+%E2%80%A2+E-commerce;Web+%E2%80%A2+iOS+%E2%80%A2+Android+%E2%80%A2+Cross-platform;Ex-Uzbekistan+Airways+Software+Engineer;Building+Fieldsmith+%E2%80%94+input+formatting+for+every+locale;Custom+software+on+request+%E2%80%94+let's+talk" alt="Typing intro"/></a>
+</p>
+<p align="center">
+<a href="mailto:gokcinodul@yandex.com?subject=Custom%20Software%20Request"><img src="https://img.shields.io/badge/Hire_me-Custom_Software-4FD1C5?style=for-the-badge&logo=rocket&logoColor=0d1117&labelColor=0d1117" alt="Hire me"/></a>
+<a href="https://github.com/sponsors/Gokcinodul"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=0d1117" alt="Sponsor"/></a>
+<a href="mailto:gokcinodul@yandex.com"><img src="https://img.shields.io/badge/gokcinodul@yandex.com-FC3F1D?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
+<a href="https://Gokcinodul.github.io/fieldsmith/"><img src="https://img.shields.io/badge/Fieldsmith_Demo-0f2027?style=for-the-badge&logo=githubpages&logoColor=4FD1C5" alt="Fieldsmith Demo"/></a>
+</p>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Gokcinodul&style=flat-square&color=2c5364&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
+## 💎 Custom Software & Sponsorship
  
 <table>
 <tr>
-<td>
-### [Fieldsmith](https://github.com/Gokcinodul/fieldsmith)
-**Format input fields as users type, for every locale.** · [Live demo →](https://Gokcinodul.github.io/fieldsmith/)
+<td width="50%" valign="top">
+<h3>🚀 Need custom software?</h3>
+<p>I design and build <b>tailor-made software</b> for businesses and startups — from idea to production.</p>
+<ul>
+<li>🌐 Web applications &amp; dashboards</li>
+<li>📱 iOS, Android &amp; cross-platform mobile apps</li>
+<li>💳 Payment gateway &amp; virtual POS integrations</li>
+<li>🛒 E-commerce platforms &amp; marketplaces</li>
+<li>🔌 APIs, integrations &amp; automation</li>
+<li>🌍 Multi-language, multi-currency products</li>
+</ul>
+<p align="center">
+<a href="mailto:gokcinodul@yandex.com?subject=Custom%20Software%20Request&body=Hi%20G%C3%B6k%C3%A7in%2C%0A%0AProject%3A%20%0APlatform%20(web%20%2F%20mobile)%3A%20%0ATimeline%3A%20%0ABudget%3A%20%0A"><img src="https://img.shields.io/badge/Request_a_project-4FD1C5?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Request a project"/></a>
+</p>
+</td>
+<td width="50%" valign="top">
+<h3>💖 Become a sponsor</h3>
+<p>Sponsorship keeps <b>Fieldsmith</b> and my other open-source tools <b>free, maintained and growing</b>.</p>
+<ul>
+<li>⭐ Your name / logo in project READMEs</li>
+<li>⚡ Priority on issues &amp; feature requests</li>
+<li>🤝 Direct line for custom work &amp; consulting</li>
+<li>🧩 New formats &amp; locales for your use case</li>
+</ul>
+<p align="center">
+<a href="https://github.com/sponsors/Gokcinodul"><img src="https://img.shields.io/badge/Sponsor_on_GitHub-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub"/></a>
+</p>
+<p align="center"><sub>Companies: sponsorship tiers include custom development hours — get in touch.</sub></p>
+</td>
+</tr>
+</table>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
+<img align="right" width="380" src="https://github-readme-stats.vercel.app/api?username=Gokcinodul&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight&bg_color=0d1117&title_color=4FD1C5&icon_color=4FD1C5" alt="GitHub stats"/>
+## ✦ About Me
  
-One file, **zero dependencies, ~21 KB gzipped**, TypeScript types included.
+I'm a **software engineer** working on the parts of software where small details carry real weight —
+**payments, forms, localisation, mobile and the data that moves between them.**
  
-- 💳 **Credit cards** — 13 networks detected (Visa, Mastercard, Amex, Troy, Mir, RuPay, UnionPay…) with Luhn validation
-- 📞 **Phone numbers for 244 countries** — searchable, accessible (ARIA) country picker, E.164 output
-- 💱 **Numbers, currency & dates** — driven by `Intl`, so `de-DE`, `en-IN` (lakh), `ja-JP` just work
-- 🏦 **IBAN & national IDs** — mod-97, Verhoeff and check digits (incl. T.C. Kimlik, CPF, Aadhaar)
-- 🔤 **Any digits in, Latin digits out** — Arabic-Indic, Persian, Devanagari, full-width
-- 🖱️ **Caret that stays put** while typing, pasting or deleting mid-value
-- 🖥️ **Works without a DOM** — `Fieldsmith.format()` runs in Node, workers and on the server
+Most recently at **Uzbekistan Airways**, I built software for an international airline, where a single
+booking crosses currencies, languages, phone formats and payment systems. That's where my rule comes from:
+ 
+> **Locale-aware by default. Validated at the edge. Reliable for every user, in every country.**
+ 
+<br clear="right"/>
+```ts
+const gokcin = {
+  role:        "Software Engineer",
+  experience:  ["Uzbekistan Airways", "Ruubiko"],
+  building:    "Fieldsmith — input formatting for every locale",
+  focus:       ["Payments", "i18n / l10n", "E-commerce", "Mobile apps", "Form UX & a11y"],
+  stack:       ["Rust", "Go", "C++", "Java", "Kotlin", "C#", "Python", "TypeScript", "PHP"],
+  mobile:      ["Swift / SwiftUI", "Kotlin / Jetpack Compose", "Flutter / Dart", "React Native"],
+  principles:  ["Zero dependencies when possible", "Tests before releases", "Typed public APIs"],
+  languages:   ["Türkçe", "English", "Русский"],
+  basedIn:     "Türkiye ⇄ Uzbekistan",
+  openTo:      ["Custom software", "Engineering roles", "Sponsorship", "Open source"],
+};
+```
+ 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
+## ⭐ Featured — Fieldsmith
+ 
+<p align="center">
+<a href="https://github.com/Gokcinodul/fieldsmith"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Gokcinodul&repo=fieldsmith&theme=tokyonight&bg_color=0d1117&title_color=4FD1C5&icon_color=4FD1C5&hide_border=true" alt="Fieldsmith"/></a>
+</p>
+<p align="center">
+<b>Format input fields as users type — for every locale.</b><br/>
+One file · <b>zero dependencies</b> · <b>~21 KB gzipped</b> · TypeScript types · MIT
+</p>
+<p align="center">
+<a href="https://github.com/Gokcinodul/fieldsmith/actions/workflows/ci.yml"><img src="https://github.com/Gokcinodul/fieldsmith/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+<img src="https://img.shields.io/badge/dependencies-0-4FD1C5?style=flat-square" alt="Zero deps"/>
+<img src="https://img.shields.io/badge/gzip-21_KB-2c5364?style=flat-square" alt="Size"/>
+<img src="https://img.shields.io/badge/countries-244-203a43?style=flat-square" alt="244 countries"/>
+<img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT"/>
+</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<p><b>💳 Credit cards</b><br/>13 networks — Visa, Mastercard, Amex, Troy, Mir, RuPay, UnionPay, JCB, Elo… Grouping per network, Luhn validation.</p>
+<p><b>📞 Phone — 244 countries</b><br/>Searchable, keyboard-accessible (ARIA) country picker. Smart shared-code detection (<code>+1 242</code> → Bahamas). Always returns <b>E.164</b>.</p>
+<p><b>💱 Numbers · Currency · Dates</b><br/>Powered by <code>Intl</code> — <code>de-DE</code>, <code>en-IN</code> (lakh), <code>ja-JP</code>, <code>fr-CH</code> work with zero config. Real-calendar date capping, leap years included.</p>
+</td>
+<td width="50%" valign="top">
+<p><b>🏦 IBAN &amp; National IDs</b><br/>mod-97, Verhoeff, ISO 7064 — T.C. Kimlik, CPF, Aadhaar, DNI, SSN, Chinese Resident ID.</p>
+<p><b>🔤 Any digits in, Latin digits out</b><br/>Arabic-Indic, Persian, Devanagari, Bengali and full-width digits accepted.</p>
+<p><b>🖱️ Caret that stays put · 🖥️ No DOM needed</b><br/>Cursor never jumps on paste or mid-edit. <code>Fieldsmith.format()</code> runs in Node, workers and on the server.</p>
+</td>
+</tr>
+</table>
 ```js
 new Fieldsmith('#amount', { currency: 'EUR', locale: 'de-DE' });   // 1.234.567,50 €
 new Fieldsmith('#phone',  { phone: { country: 'GB' } });           // 07700 900123
 new Fieldsmith('#card',   { creditCard: true });                   // 4111 1111 1111 1111
+ 
+Fieldsmith.isValid('DE89 3704 0044 0532 0130 00', 'iban');         // true
+Fieldsmith.detectCard('9792 03');                                  // "troy"
 ```
  
-`JavaScript` · `TypeScript` · `Intl API` · `Node.js test runner` · `GitHub Actions` · `MIT`
+<p align="center">
+<a href="https://Gokcinodul.github.io/fieldsmith/"><b>▶ Try the live demo</b></a> &nbsp;·&nbsp;
+<a href="https://github.com/Gokcinodul/fieldsmith"><b>📖 Read the docs</b></a> &nbsp;·&nbsp;
+<a href="https://github.com/Gokcinodul/fieldsmith/stargazers"><b>⭐ Star the repo</b></a> &nbsp;·&nbsp;
+<a href="https://github.com/sponsors/Gokcinodul"><b>💖 Sponsor</b></a>
+</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
+## 💼 Experience
  
+<table>
+<tr>
+<td width="90" align="center">✈️</td>
+<td>
+<b>Software Engineer</b> — <b>Uzbekistan Airways</b><br/>
+<sub>Most recent role · Tashkent, Uzbekistan</sub><br/>
+Built software for an international airline's digital channels, working across multi-currency payments, multilingual interfaces and international customer data.
+</td>
+</tr>
+<tr>
+<td width="90" align="center">🛠️</td>
+<td>
+<b>Developer</b> — <b>Ruubiko</b><br/>
+<sub>Open source · E-commerce · Custom software</sub><br/>
+Building <b>Fieldsmith</b> and the <b>Ruubiko e-commerce</b> platform; payment gateway integrations, developer tooling and custom client projects.
 </td>
 </tr>
 </table>
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
+## 🧰 More Projects
  
-## 🧰 Other Projects
- 
-| Project | Description | Tech |
+<p align="center">
+<a href="https://github.com/Gokcinodul/kuveyt"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Gokcinodul&repo=kuveyt&theme=tokyonight&bg_color=0d1117&title_color=4FD1C5&icon_color=4FD1C5&hide_border=true" alt="kuveyt"/></a>
+<a href="https://github.com/Gokcinodul/php-api-doviz"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Gokcinodul&repo=php-api-doviz&theme=tokyonight&bg_color=0d1117&title_color=4FD1C5&icon_color=4FD1C5&hide_border=true" alt="php-api-doviz"/></a>
+</p>
+<p align="center">
+<a href="https://github.com/Gokcinodul/EcommerceX"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Gokcinodul&repo=EcommerceX&theme=tokyonight&bg_color=0d1117&title_color=4FD1C5&icon_color=4FD1C5&hide_border=true" alt="EcommerceX"/></a>
+<a href="https://github.com/Gokcinodul/bootstrap-maxlength"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Gokcinodul&repo=bootstrap-maxlength&theme=tokyonight&bg_color=0d1117&title_color=4FD1C5&icon_color=4FD1C5&hide_border=true" alt="bootstrap-maxlength"/></a>
+</p>
+<details>
+<summary><b>📋 Project details</b></summary>
+<br/>
+| Project | What it does | Stack |
 |---|---|---|
 | [**kuveyt**](https://github.com/Gokcinodul/kuveyt) | Kuveyt Türk **Virtual POS** payment gateway integration for Laravel. | PHP · Laravel |
-| [**php-api-doviz**](https://github.com/Gokcinodul/php-api-doviz) | Drop-in PHP helper that adds **live exchange rates** for many currencies to any site. | PHP |
+| [**php-api-doviz**](https://github.com/Gokcinodul/php-api-doviz) | Drop-in helper that adds **live exchange rates** for many currencies to any site. | PHP |
 | [**EcommerceX**](https://github.com/Gokcinodul/EcommerceX) | **Ruubiko e-commerce** platform — catalogue, cart and order flow. | PHP |
-| [**bootstrap-maxlength**](https://github.com/Gokcinodul/bootstrap-maxlength) | Remaining-character counter for inputs using Bootstrap badges and HTML5 `maxlength`. | JavaScript · Bootstrap |
-| [**gulp**](https://github.com/Gokcinodul/gulp) | Gulp setup and guide (Turkish) for automating front-end build tasks. | JavaScript · Gulp |
+| [**bootstrap-maxlength**](https://github.com/Gokcinodul/bootstrap-maxlength) | Remaining-character counter using Bootstrap badges and HTML5 `maxlength`. | JavaScript · Bootstrap |
+| [**gulp**](https://github.com/Gokcinodul/gulp) | Gulp setup and Turkish guide for automating front-end build tasks. | JavaScript · Gulp |
  
----
- 
+</details>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
 ## 🛠️ Tech Stack
  
-**Languages & Runtime**
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<h3 align="center">⚙️ Systems & Performance</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=rust,go,cpp,c,zig&theme=dark&perline=10" alt="Systems languages"/>
 </p>
-**Frameworks & Tools**
-<p>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Gulp-CF4647?style=flat-square&logo=gulp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<h3 align="center">🏗️ Backend & Enterprise</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,kotlin,scala,cs,py,php,elixir,haskell&theme=dark&perline=10" alt="Backend languages"/>
 </p>
-**Domains**
-`Payment gateways` · `Card & IBAN validation` · `i18n / l10n` · `E-commerce` · `Form UX & accessibility` · `Open-source libraries`
- 
----
- 
-## 📊 GitHub Stats
+<h3 align="center">🌐 Web</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,sass,bash&theme=dark&perline=10" alt="Web languages"/>
+</p>
+<h3 align="center">📱 Mobile Apps — iOS · Android · Cross-platform</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=swift,kotlin,java,dart,flutter,react,androidstudio,firebase&theme=dark&perline=10" alt="Mobile"/>
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
+<img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI"/>
+<img src="https://img.shields.io/badge/Objective--C-438EFF?style=for-the-badge&logo=apple&logoColor=white" alt="Objective-C"/>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
+<img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
+<br/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo"/>
+<img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode"/>
+<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio"/>
+</p>
+<h3 align="center">🧩 Frameworks</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=spring,dotnet,laravel,django,fastapi,nestjs,nodejs,react,nextjs,vue,tailwind&theme=dark&perline=12" alt="Frameworks"/>
+</p>
+<h3 align="center">🗄️ Data & Messaging</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka,rabbitmq,graphql,elasticsearch&theme=dark&perline=10" alt="Data"/>
+</p>
+<h3 align="center">☁️ Cloud & DevOps</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,aws,gcp,azure,nginx,linux,githubactions,git&theme=dark&perline=10" alt="Cloud & DevOps"/>
+</p>
+<p align="center">
+<code>Payment gateways</code> · <code>Card &amp; IBAN validation</code> · <code>i18n / l10n</code> · <code>Intl API</code> · <code>E-commerce</code> · <code>Form UX &amp; accessibility</code> · <code>CI/CD</code><br/>
+<code>Distributed systems</code> · <code>Microservices</code> · <code>Event-driven architecture</code> · <code>Concurrency</code> · <code>High-performance APIs</code> · <code>Cloud-native</code><br/>
+<code>Native iOS &amp; Android</code> · <code>Cross-platform mobile</code> · <code>In-app payments</code> · <code>Push notifications</code> · <code>Offline-first apps</code>
+</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
+## 📈 Activity
  
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gokcinodul&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokcinodul&layout=compact&hide_border=true" alt="Top Languages"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=Gokcinodul&theme=tokyonight&background=0d1117&ring=4FD1C5&fire=4FD1C5&currStreakLabel=4FD1C5&hide_border=true" alt="Streak"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokcinodul&layout=compact&langs_count=8&theme=tokyonight&bg_color=0d1117&title_color=4FD1C5&hide_border=true" alt="Top languages"/>
 </p>
----
- 
-## 📫 Get in Touch
- 
-Open to **software engineering roles, freelance work and open-source collaboration** —
-especially around payments, e-commerce and internationalised web apps.
- 
-📧 **[gokcinodul@yandex.com](mailto:gokcinodul@yandex.com)**
- 
-If Fieldsmith saves you time, a ⭐ on the repo means a lot.
+<p align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gokcinodul&bg_color=0d1117&color=4FD1C5&line=2c5364&point=ffffff&area=true&area_color=203a43&hide_border=true" alt="Contribution graph"/>
+</p>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gokcinodul/Gokcinodul/output/github-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gokcinodul/Gokcinodul/output/github-snake.svg"/>
+<img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/Gokcinodul/Gokcinodul/output/github-snake.svg"/>
+</picture>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" alt=""/>
+## 📫 Let's Build Something
  
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Gokcinodul&style=flat-square&color=blue" alt="Profile views"/>
+Have an idea, a product or a problem that needs <b>custom software</b>?<br/>
+Web, mobile, payments or integrations — <b>send me a message and let's talk.</b>
 </p>
+<p align="center">
+<a href="mailto:gokcinodul@yandex.com?subject=Custom%20Software%20Request"><img src="https://img.shields.io/badge/Start_a_project-gokcinodul@yandex.com-4FD1C5?style=for-the-badge&logo=maildotru&logoColor=0d1117&labelColor=0d1117" alt="Start a project"/></a>
+<a href="https://github.com/sponsors/Gokcinodul"><img src="https://img.shields.io/badge/Support_my_work-Sponsor-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=0d1117" alt="Sponsor"/></a>
+</p>
+<p align="center"><sub>If Fieldsmith saves you time, a ⭐ on the repo means a lot.</sub></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt=""/>
  
